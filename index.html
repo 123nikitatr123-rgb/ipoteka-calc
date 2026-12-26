@@ -35,16 +35,17 @@
     padding: 0 48px;
   }
 
-  /* ---------- Шапка (на ПК — закреплена) ---------- */
+  /* ---------- Шапка (на ПК — закреплена только верхняя полоса с меню) ---------- */
   header {
     background: var(--green-dark);
     color: #fff;
   }
   @media (min-width: 761px) {
-    header {
+    .topbar {
       position: sticky;
       top: 0;
       z-index: 100;
+      background: var(--green-dark);
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
     }
     section[id] { scroll-margin-top: 70px; }
@@ -362,11 +363,11 @@
     color: #fff;
   }
 
-  /* ---------- Мобильная версия — как было раньше, ничего нового ---------- */
+  /* ---------- Мобильная версия ---------- */
   @media (max-width: 760px) {
-    body { padding-bottom: 68px; }      /* место под нижнюю панель */
-    .mobile-nav { display: flex; }      /* панель видна только на телефоне */
-    .topbar nav { display: none; }      /* верхнее меню на телефоне скрыто, как и было */
+    body { padding-bottom: 68px; }
+    .mobile-nav { display: flex; }
+    .topbar nav { display: none; }
     .hero {
       grid-template-columns: 1fr;
       gap: 14px;
